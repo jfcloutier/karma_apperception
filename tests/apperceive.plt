@@ -1,6 +1,5 @@
 /*
-[load].
-['tests/apperception/apperceive.plt'].
+[load_tests].
 run_tests(apperceive).
 */
 
@@ -9,8 +8,8 @@ run_tests(apperceive).
 :- use_module(utils(logger)).
 :- use_module(apperception(sequence)).
 :- use_module(apperception(apperception_engine)).
-:- use_module(tests(leds_observations)).
-:- use_module(tests(eca_observations)).
+:- use_module(apperception('../tests/leds_observations')).
+:- use_module(apperception('../tests/eca_observations')).
 
 test(find_led_causal_theories) :-
     set_log_level(note),
